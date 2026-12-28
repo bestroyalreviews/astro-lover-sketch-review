@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bestroyalreviews.github.io/astro-lover-sketch-review/sitemap.xml
